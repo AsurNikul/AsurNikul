@@ -3,7 +3,7 @@
 <img src="./assets/hero.svg" alt="Nikul Solanki, Senior Full Stack and React Native Developer. 500,000+ installs on a production health app." width="100%"/>
 
 <a href="https://nikulsolanki.in">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&height=44&lines=Senior+Full+Stack+%26+React+Native+Developer;Shipping+iOS+%26+Android+apps+to+production;React+Native+%E2%80%A2+TypeScript+%E2%80%A2+Node.js+%E2%80%A2+PostgreSQL;Open+to+remote+%26+freelance+work" alt="Typing animation: Senior Full Stack and React Native Developer"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&height=44&lines=Senior+Full+Stack+%26+React+Native+Developer;Shipping+iOS+%26+Android+apps+to+production;React+Native+%E2%80%A2+TypeScript+%E2%80%A2+Node.js+%E2%80%A2+PostgreSQL;Docker+%E2%80%A2+Claude+Code+%E2%80%A2+Cursor;Open+to+remote+%26+freelance+work" alt="Typing animation: Senior Full Stack and React Native Developer"/>
 </a>
 
 <p>
@@ -17,18 +17,19 @@
 
 ## About
 
-I build mobile apps end to end: **React Native** clients for iOS and Android, and the **Node.js / Express** APIs, **PostgreSQL / MongoDB** databases and **Firebase** services behind them. I have 5+ years in production, mostly in healthcare, fitness and education, and I also build web products and admin dashboards with **React** and **Next.js**.
+I build mobile apps end to end: **React Native** clients for iOS and Android, and the **Node.js / Express / Nest.js** APIs, **PostgreSQL / MongoDB** databases, **Redis** caching and **Firebase** services behind them, containerized with **Docker** and served behind **Nginx**. I have 5+ years in production, mostly in healthcare, fitness and education, and I also build web products and admin dashboards with **React** and **Next.js**.
 
 - **Mobile architecture:** Redux Toolkit state, REST API integration, real-time features, push notifications, deep linking
 - **Production work:** performance optimization, app store releases, debugging live apps
 - **Healthcare:** features for **Health-e**, a digital health locker integrated with India's ABDM / ABHA, with 500,000+ installs
-- **AI-assisted workflow:** I use Cursor to move faster without cutting corners
+- **Backend & DevOps:** REST & GraphQL APIs, WebSockets / Socket.IO, Prisma / TypeORM, BullMQ queues, JWT & OAuth2, Docker, Nginx, CI/CD
+- **AI-assisted workflow:** Claude Code, Cursor and prompt engineering to ship faster without cutting corners
 
 Based in Ahmedabad, India. I speak Gujarati, Hindi and English.
 
 ## Tech stack
 
-<img src="./assets/stack.svg" alt="Tech stack: React Native, TypeScript, JavaScript, iOS, Android, Redux Toolkit, React Query, React, Next.js, Node.js, Express, PostgreSQL, MongoDB, Firebase, Redis, Docker, GitHub Actions, Git, Xcode, Android Studio, Postman, Figma, Cursor." width="100%"/>
+<img src="./assets/stack.svg" alt="Tech stack: React Native, TypeScript, JavaScript, iOS, Android, Redux Toolkit, React Query, React, Next.js, Node.js, Express, Nest.js, Nginx, PostgreSQL, MongoDB, Firebase, Redis, Docker, GitHub Actions, Git, Xcode, Android Studio, Postman, Figma. AI tooling: Claude Code, Cursor, prompt engineering, AI-assisted development." width="100%"/>
 
 ## Shipped products
 
@@ -70,6 +71,6 @@ Looking for a senior React Native or full-stack engineer? I'm open to remote and
 <details>
 <summary>Plain-text summary</summary>
 
-**Nikul Solanki, Senior Full Stack & React Native Developer** (Ahmedabad, India). 5+ years building production iOS and Android apps with React Native and TypeScript, plus Node.js / Express APIs on PostgreSQL and MongoDB. Shipped Health-e (ABDM / ABHA health app, 500,000+ installs), GymVice (fitness marketplace) and Simple Practice (SSAT test prep), and built a full-stack crop and farm tracking platform. Also works with React, Next.js, Firebase, Redis and Docker.
+**Nikul Solanki, Senior Full Stack & React Native Developer** (Ahmedabad, India). 5+ years building production iOS and Android apps with React Native and TypeScript, plus Node.js / Express APIs on PostgreSQL and MongoDB. Shipped Health-e (ABDM / ABHA health app, 500,000+ installs), GymVice (fitness marketplace) and Simple Practice (SSAT test prep), and built a full-stack crop and farm tracking platform. Also works with React, Next.js, Nest.js, Firebase, Redis, Docker and Nginx, and uses Claude Code, Cursor and prompt engineering for AI-assisted development.
 
 </details>

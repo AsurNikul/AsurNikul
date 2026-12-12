@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="422" viewBox="0 0 900 422" role="img" aria-labelledby="t d">
-<title id="t">Tech stack</title><desc id="d">Technologies grouped by mobile, state and data, web and backend, databases and cloud, and tooling.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="476" viewBox="0 0 900 476" role="img" aria-labelledby="t d">
+<title id="t">Tech stack</title><desc id="d">Technologies grouped by mobile, state and data, web and backend, databases and cloud, tooling, and AI tooling.</desc>
 <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
-<rect width="900" height="422" rx="16" fill="#0b1220" stroke="#1e2a40"/>
+<rect width="900" height="476" rx="16" fill="#0b1220" stroke="#1e2a40"/>
 <rect x="32" y="30" width="4" height="18" rx="2" fill="url(#g)"/>
 <text x="46" y="45" font-family="'JetBrains Mono','Fira Code',Menlo,Consolas,monospace" font-size="14" font-weight="700" letter-spacing="2" fill="#e6edf7">TECH STACK</text>
 <rect x="32" y="62" width="836" height="1" fill="#1e2a40"/>
@@ -29,6 +29,8 @@
 <rect x="368" y="248" width="83" height="32" rx="16" fill="#111a2b" stroke="#1e2a40"/><circle cx="384" cy="264" r="4" fill="#4ade80"/><text x="396" y="269" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#e6edf7">Node.js</text>
 <rect x="459" y="248" width="83" height="32" rx="16" fill="#111a2b" stroke="#1e2a40"/><circle cx="475" cy="264" r="4" fill="#4ade80"/><text x="487" y="269" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#e6edf7">Express</text>
 <rect x="550" y="248" width="69" height="32" rx="16" fill="#111a2b" stroke="#1e2a40"/><circle cx="566" cy="264" r="4" fill="#4ade80"/><text x="578" y="269" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#e6edf7">Redis</text>
+<rect x="627" y="248" width="83" height="32" rx="16" fill="#111a2b" stroke="#1e2a40"/><circle cx="643" cy="264" r="4" fill="#4ade80"/><text x="655" y="269" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#e6edf7">Nest.js</text>
+<rect x="718" y="248" width="69" height="32" rx="16" fill="#111a2b" stroke="#1e2a40"/><circle cx="734" cy="264" r="4" fill="#4ade80"/><text x="746" y="269" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#e6edf7">Nginx</text>
 <text x="32" y="324" font-family="'JetBrains Mono','Fira Code',Menlo,Consolas,monospace" font-size="11" letter-spacing="1.5" fill="#8b98ad">DATABASES &amp; CLOUD</text>
 <rect x="200" y="302" width="105" height="32" rx="16" fill="#111a2b" stroke="#1e2a40"/><circle cx="216" cy="318" r="4" fill="#fbbf24"/><text x="228" y="323" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#e6edf7">PostgreSQL</text>
 <rect x="313" y="302" width="83" height="32" rx="16" fill="#111a2b" stroke="#1e2a40"/><circle cx="329" cy="318" r="4" fill="#fbbf24"/><text x="341" y="323" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#e6edf7">MongoDB</text>
@@ -41,5 +43,9 @@
 <rect x="340" y="356" width="133" height="32" rx="16" fill="#111a2b" stroke="#1e2a40"/><circle cx="356" cy="372" r="4" fill="#f472b6"/><text x="368" y="377" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#e6edf7">Android Studio</text>
 <rect x="481" y="356" width="83" height="32" rx="16" fill="#111a2b" stroke="#1e2a40"/><circle cx="497" cy="372" r="4" fill="#f472b6"/><text x="509" y="377" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#e6edf7">Postman</text>
 <rect x="572" y="356" width="69" height="32" rx="16" fill="#111a2b" stroke="#1e2a40"/><circle cx="588" cy="372" r="4" fill="#f472b6"/><text x="600" y="377" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#e6edf7">Figma</text>
-<rect x="649" y="356" width="76" height="32" rx="16" fill="#111a2b" stroke="#1e2a40"/><circle cx="665" cy="372" r="4" fill="#f472b6"/><text x="677" y="377" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#e6edf7">Cursor</text>
+<text x="32" y="432" font-family="'JetBrains Mono','Fira Code',Menlo,Consolas,monospace" font-size="11" letter-spacing="1.5" fill="#8b98ad">AI TOOLING</text>
+<rect x="200" y="410" width="119" height="32" rx="16" fill="#111a2b" stroke="#1e2a40"/><circle cx="216" cy="426" r="4" fill="#22d3ee"/><text x="228" y="431" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#e6edf7">Claude Code</text>
+<rect x="327" y="410" width="76" height="32" rx="16" fill="#111a2b" stroke="#1e2a40"/><circle cx="343" cy="426" r="4" fill="#22d3ee"/><text x="355" y="431" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#e6edf7">Cursor</text>
+<rect x="411" y="410" width="168" height="32" rx="16" fill="#111a2b" stroke="#1e2a40"/><circle cx="427" cy="426" r="4" fill="#22d3ee"/><text x="439" y="431" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#e6edf7">Prompt Engineering</text>
+<rect x="587" y="410" width="168" height="32" rx="16" fill="#111a2b" stroke="#1e2a40"/><circle cx="603" cy="426" r="4" fill="#22d3ee"/><text x="615" y="431" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#e6edf7">AI-assisted Dev</text>
 </svg>
